@@ -1,0 +1,22 @@
+{
+  "name": "asset-manager-worker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "secret": "wrangler secret put REPLICATE_API_TOKEN"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241022.0",
+    "@types/pngjs": "^6.0.5",
+    "typescript": "^5.5.2",
+    "wrangler": "^3.78.7"
+  },
+  "dependencies": {
+    "@ai-sdk/replicate": "^2.0.28",
+    "ai": "^6.0.147",
+    "pngjs": "^7.0.0",
+    "upng-js": "^2.1.0"
+  }
+}

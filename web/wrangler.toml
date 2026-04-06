@@ -1,0 +1,17 @@
+name = "dreamforge"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "asset-manager"
+database_id = "d92f37e8-fbc8-4c3d-847f-7573fdf9f5dc"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "asset-manager-output"
+
+# Secrets (definir via: wrangler pages secret put REPLICATE_API_TOKEN)
+# REPLICATE_API_TOKEN
+# JWT_SECRET

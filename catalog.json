@@ -1,0 +1,17 @@
+{
+  "assets": [
+    {
+      "id": "merchants-of-vercel/merchant_cart_horse",
+      "name": "merchant_cart_horse",
+      "project": "merchants-of-vercel",
+      "description": "horse-drawn merchant cart with driver sitting on front bench, wooden cargo area with crates and sacks, side view",
+      "native": "/Users/wallysson.nunes/www/journeystudios/asset-manager/output/merchants-of-vercel/merchant_cart_horse.png",
+      "preview": "/Users/wallysson.nunes/www/journeystudios/asset-manager/output/merchants-of-vercel/merchant_cart_horse_preview.png",
+      "width": 96,
+      "height": 48,
+      "palette": "palettes/merchants-of-vercel.json",
+      "prompt": "horse-drawn merchant cart with driver sitting on front bench, wooden cargo area with crates and sacks, side view",
+      "created_at": "2026-04-06T13:24:16.292229"
+    }
+  ]
+}
